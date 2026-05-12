@@ -1,0 +1,14 @@
+# Vivado
+.runs/
+.sim/
+.cache/
+.hw/
+.ip_user_files/
+.Xil/
+.bit
+
+*.log
+*.jou
+*.wdb
+*.pb
+*.str
